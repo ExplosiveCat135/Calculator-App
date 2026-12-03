@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>files</key>
+	<dict>
+		<key>Resources/base_library.zip</key>
+		<data>
+		ofWLf3yrrsVO8j7nRq2TTGie/F8=
+		</data>
+		<key>Resources/icon-windowed.icns</key>
+		<data>
+		eEHOuYpZLB0vKGVIWGZOh5rH8+o=
+		</data>
+	</dict>
+	<key>files2</key>
+	<dict>
+		<key>MacOS/PySide6/Qt/plugins/generic/libqtuiotouchplugin.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			j4tLH6qXzqPDvASL2YRVoUF83Qc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8f8b4b1faa97cea3c3bc048bd98455a1417cdd07"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/iconengines/libqsvgicon.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			NmS4JbmqlKmEl4Pj9MdvWzc0sJ0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3664b825b9aa94a9849783e3f4c76f5b3734b09d"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqgif.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lnkFvop4B4nERYLgZI5Hic34qXU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"967905be8a780789c44582e0648e4789cdf8a975"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqicns.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zrW/9XTYqqYbc9gig1J7Bi49Ovw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ceb5bff574d8aaa61b73d82283527b062e3d3afc"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqico.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vZEfu8yZcymDYEPL0eQq5AzkFpU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bd911fbbcc997329836043cbd1e42ae40ce41695"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqjpeg.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aPl6bcIbTcjWeW0eYj7z98bLrEA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"68f97a6dc21b4dc8d6796d1e623ef3f7c6cbac40"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqmacheif.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VW1UpXusNUwQVVS8KGLCYkAFZ44=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"556d54a57bac354c105554bc2862c2624005678e"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqmacjp2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			kON0rkapQEIlmrTS+02hloezRNQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"90e374ae46a94042259ab4d2fb4da19687b344d4"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqpdf.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			0EFiU/6Fky1SboKvnu0hwM+5ViA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d0416253fe85932d526e82af9eed21c0cfb95620"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqsvg.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Sa3zNmzDpOKaK+CvpVFt5q/JYR4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"49adf3366cc3a4e29a2be0afa5516de6afc9611e"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqtga.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ijkSTVvtuzWy+6rNS+TX9Klu0os=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8a39124d5bedbb35b2fbaacd4be4d7f4a96ed28b"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqtiff.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MZi99UGQVOSkIhqhRzqBc/6G9/U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3198bdf5419054e4a4221aa1473a8173fe86f7f5"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqwbmp.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			NCgB3uBarFZax8oO0h9VDilNcrY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"342801dee05aac565ac7ca0ed21f550e294d72b6"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/imageformats/libqwebp.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			KKtP2BH23D6tybUkc0s6pqVRE78=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"28ab4fd811f6dc3eadc9b524734b3aa6a55113bf"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/networkinformation/libqscnetworkreachability.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/rF/iFDexkyoiWE+WwHc2r9EfIg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"feb17f8850dec64ca889613e5b01dcdabf447c88"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7Zyqsiqp0kUJ8iEp2vnP/7i1L2Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ed9caab22aa9d24509f22129daf9cfffb8b52f66"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/platforms/libqcocoa.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			6BDZNdRnlAxvikGLzIpc9ArJDSQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e810d935d467940c6f8a418bcc8a5cf40ac90d24"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/platforms/libqminimal.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			YIU9GfOi6YSDRiOFrb8Sl8v7qvY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"60853d19f3a2e98483462385adbf1297cbfbaaf6"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/platforms/libqoffscreen.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fGMZCNCrSN9BsIvy5zcN4/tC4Q8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7c631908d0ab48df41b08bf2e7370de3fb42e10f"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/styles/libqmacstyle.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			RavF407ROMGla3Gf2A3sZb4B+5Q=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"45abc5e34ed138c1a56b719fd80dec65be01fb94"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/tls/libqcertonlybackend.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2US318emfC6U/4Hj/dVGfcEsZWo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d944b7d7c7a67c2e94ff81e3fdd5467dc12c656a"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/tls/libqopensslbackend.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			n2JS2Ba2oedM1mZnx8kuyTJixrY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9f6252d816b6a1e74cd66667c7c92ec93262c6b6"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/plugins/tls/libqsecuretransportbackend.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yO13CeascDZMh8bMMV5Av80DvzU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c8ed7709e6ac70364c87c6cc315e40bfcd03bf35"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_ar.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			l/OY1G3HJmSo0+I0F5oUEDWO60o=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"54a48594468f4d7626244b8aed7e59ab642ea616" or cdhash H"97f398d46dc72664a8d3e234179a1410358eeb4a"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_bg.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			LLRTrypVvcTdw4bEFiuWJVAJ5kY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0ababd813abb6c5edd9ba99fe55e8ba1759828bf" or cdhash H"2cb453af2a55bdc4ddc386c4162b96255009e646"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_ca.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nl/TlAngEXiaT196Vsa0CVjoL2k=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f0d6f3585e0ba3443a6e8a08aef406c9ec5369a6" or cdhash H"9e5fd39409e011789a4f5f7a56c6b40958e82f69"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_cs.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fRAz7M1xmi2Fq/oeLECqkia1QjM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3ed6cf728eadcfac3381f567edcb8d6f53c85575" or cdhash H"7d1033eccd719a2d85abfa1e2c40aa9226b54233"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_da.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ur3MEONn6pN4akWSOkg80Xjgltc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9990c0ede3af92c3affead6cf5c13b2c424c9195" or cdhash H"babdcc10e367ea93786a45923a483cd178e096d7"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_de.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dz626m3VXT7XKESYvIg+yMIuGsE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6d55967ef1e0ddceb04648585de33172f14927d7" or cdhash H"773eb6ea6dd55d3ed7284498bc883ec8c22e1ac1"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_en.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ojap/mBRYoD2VDRP7obPps1GoGE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c3af50db4a390c756df5f7e8e2d270eb8bdae9b6" or cdhash H"a236a9fe60516280f654344fee86cfa6cd46a061"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_es.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dmZaBDP/PzFVA2sNgu6CTmZ8cGw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2a1270ac2183fc0db1b699e34185b3e86aeb417c" or cdhash H"76665a0433ff3f3155036b0d82ee824e667c706c"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_fa.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rMWncd5B9di/WUFrpv96rrUTPKg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6c5b33eb49094c6ec6d3a9bf77c5fdc13dd7593f" or cdhash H"acc5a771de41f5d8bf59416ba6ff7aaeb5133ca8"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_fi.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ap1VDrMIq7wcW1M8SVHf0mBCkNA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f53f3775d8c409f0c7d8ac350bc35765ddd1d548" or cdhash H"6a9d550eb308abbc1c5b533c4951dfd2604290d0"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_fr.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rz0Hzxi9gfuOtLmI4cK2BOKlWf0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fb98dde591b0266f9c03340219ada93b8131b66b" or cdhash H"af3d07cf18bd81fb8eb4b988e1c2b604e2a559fd"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_gd.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			0hwI40eyv9Wq/TXzddzBQt1RSd8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e5e2ae223b26e21a89993f0d152971121c1549ba" or cdhash H"d21c08e347b2bfd5aafd35f375dcc142dd5149df"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_he.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4+e7s6K5NXT6LvkGsKgirwKYSvY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6677a1e0ebe819c5e76604711b89d7b1b5c43a2f" or cdhash H"e3e7bbb3a2b93574fa2ef906b0a822af02984af6"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_hr.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Bjb/qMh3K1pGnDbBLh8cN4xetp8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b1cef1ff647facdae1ae8bd13ba8bf61b1262a50" or cdhash H"0636ffa8c8772b5a469c36c12e1f1c378c5eb69f"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_hu.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EHNi0ZjEOV6hjL3NpwPNX+4lJt4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"aa45a380f64c4251ff109510bf9ffa8fd482d53a" or cdhash H"107362d198c4395ea18cbdcda703cd5fee2526de"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_it.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			9yZ+IdGK3dQim0Quv1Li+xmDwYs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1a583543b30781c43965a0283de3ec1af79e5e13" or cdhash H"f7267e21d18addd4229b442ebf52e2fb1983c18b"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_ja.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			r8a3EnO9E6cfs85oe/eNXPXm9G8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4c4410c7f8e3c9af37bd6136686106891ff65a7b" or cdhash H"afc6b71273bd13a71fb3ce687bf78d5cf5e6f46f"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_ko.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bwWfC7zAQca8UTbrstpmlfVSeH8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f817f399f46baad5b74f2e6a9cdeba37c352759f" or cdhash H"6f059f0bbcc041c6bc5136ebb2da6695f552787f"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_lv.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vI4hnShbD7uIFQ962Yr+7SjqvnA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cbf09f8e41ea95ff8e9539d93c6886c1bb1b9d24" or cdhash H"bc8e219d285b0fbb88150f7ad98afeed28eabe70"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_nl.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/MgUtp7QaziWR4zrZkTfQ31Igmk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"de4b5ee3deda93143b30e570fd07f624cab2fd5c" or cdhash H"fcc814b69ed06b3896478ceb6644df437d488269"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_nn.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8IagFM7xPPPBmSQgwLhOIRCp56Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"52fc8f1082492600c695c24ab1f779eeaf8b7bce" or cdhash H"f086a014cef13cf3c1992420c0b84e2110a9e7a6"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_pl.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TexqsLC29bshoTKH504HtoCxHno=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"31bc5c2898979b5eb4815c76b0c0196ff1b7180e" or cdhash H"4dec6ab0b0b6f5bb21a13287e74e07b680b11e7a"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_pt_BR.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			D3IpBUGnnYUxXK2h9Te7G4wYbBc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"788423047975b0ff86203b74c13b6e27e2027c0c" or cdhash H"0f72290541a79d85315cada1f537bb1b8c186c17"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_ru.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ivybzAIkoA8IRAqN3KCfgN3j9H0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"35f89e907eb1a0f2044aea6b59b4a1e82103c6db" or cdhash H"8afc9bcc0224a00f08440a8ddca09f80dde3f47d"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_sk.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			6JiORT45MOArWC4+mC138d8MFx4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cfa884b1e7813c9051eee6176ba549d3ecb9ce78" or cdhash H"e8988e453e3930e02b582e3e982d77f1df0c171e"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_tr.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aejy3eRBNdUq1sToWdcppNKmBII=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"608e3fd1cde867df88b43470b2d70d6cc8858f1e" or cdhash H"69e8f2dde44135d52ad6c4e859d729a4d2a60482"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_uk.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			CMO4s89YqbMs77MkrgtVMUlbsAw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3233b087dc26a08b05b561a81763778b6b2a9bb5" or cdhash H"08c3b8b3cf58a9b32cefb324ae0b5531495bb00c"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_zh_CN.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zvsT+cxb5rt6b2iyUWWJYZnkSQY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fc90988daa4a77c2fb4a537bbaf1882b4f70914e" or cdhash H"cefb13f9cc5be6bb7a6f68b25165896199e44906"</string>
+		</dict>
+		<key>MacOS/PySide6/Qt/translations/qtbase_zh_TW.qm</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			3Gz59bPoXe2fQR1zzDfM4jx32hQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2f942d794ac7c5b7f860ccb3dd3cb40dc8361287" or cdhash H"dc6cf9f5b3e85ded9f411d73cc37cce23c77da14"</string>
+		</dict>
+		<key>MacOS/PySide6/QtCore.abi3.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HP2EOPTdgwuSV6tthF0G1GrCb9Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1cfd8438f4dd830b9257ab6d845d06d46ac26fd6"</string>
+		</dict>
+		<key>MacOS/PySide6/QtDBus.abi3.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sJ8lJnPOl+iKNQosW5jkGZWQhQs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b09f252673ce97e88a350a2c5b98e4199590850b"</string>
+		</dict>
+		<key>MacOS/PySide6/QtGui.abi3.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xy5ygnUc6CdB/rwc/zA1VBiKRis=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c72e7282751ce82741febc1cff303554188a462b"</string>
+		</dict>
+		<key>MacOS/PySide6/QtNetwork.abi3.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			SObshp6T4zNGgy64F02foh3+6Es=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"48e6ec869e93e33346832eb8174d9fa21dfee84b"</string>
+		</dict>
+		<key>MacOS/PySide6/QtWidgets.abi3.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PYivC9cYxCE1nTLtsnP4Q22dd2s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3d88af0bd718c421359d32edb273f8436d9d776b"</string>
+		</dict>
+		<key>MacOS/QtCore</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TptWxIOWZ5v0pd7p41OtP3v+dGI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4e9b56c48396679bf4a5dee9e353ad3f7bfe7462"</string>
+		</dict>
+		<key>MacOS/QtDBus</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yH149IBq+mXMOukAjgL4R57/F/s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c87d78f4806afa65cc3ae9008e02f8479eff17fb"</string>
+		</dict>
+		<key>MacOS/QtGui</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			44dyDiCRMUk7n/ebUKEf0Ijt9hk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e387720e209131493b9ff79b50a11fd088edf619"</string>
+		</dict>
+		<key>MacOS/QtNetwork</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			my7p7Nhl1NBl8Pp8DH7agTyUwpE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9b2ee9ecd865d4d065f0fa7c0c7eda813c94c291"</string>
+		</dict>
+		<key>MacOS/QtOpenGL</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			y2q7J6+q53IH0oTuroj+HYsaUk8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cb6abb27afaae77207d284eeae88fe1d8b1a524f"</string>
+		</dict>
+		<key>MacOS/QtPdf</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			SOCxoZBshGlee+lqlwsODV7sGPI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"48e0b1a1906c84695e7be96a970b0e0d5eec18f2"</string>
+		</dict>
+		<key>MacOS/QtQml</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mflf8Tjv6G0va6g+h5Cw7EVuvZY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"99f95ff138efe86d2f6ba83e8790b0ec456ebd96"</string>
+		</dict>
+		<key>MacOS/QtQmlModels</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pR2YpXJlLrFo+g5phXg+dBYWINY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a51d98a572652eb168fa0e6985783e74161620d6"</string>
+		</dict>
+		<key>MacOS/QtQuick</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/F8LMa+ukkTXBPgsf8tuqjpoQuY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fc5f0b31afae9244d704f82c7fcb6eaa3a6842e6"</string>
+		</dict>
+		<key>MacOS/QtSvg</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			icknsvmUoz1Ee3+Q+nt4d5iq5Fs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"89c927b2f994a33d447b7f90fa7b787798aae45b"</string>
+		</dict>
+		<key>MacOS/QtVirtualKeyboard</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Ul+cqlpeauvoeEvzj7iJ7SD5pw4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"525f9caa5a5e6aebe8784bf38fb889ed20f9a70e"</string>
+		</dict>
+		<key>MacOS/QtWidgets</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EHHTbeO0SPg53DGqv4l05o22bH0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1071d36de3b448f839dc31aabf8974e68db66c7d"</string>
+		</dict>
+		<key>MacOS/base_library.zip</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Resources/base_library.zip</string>
+		</dict>
+		<key>MacOS/lib-dynload/_bisect.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			QWvHcotrJa/dJcWGIlB8M7pgwSI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0692181023b93a19534f2fbe89023f74957cc218" or cdhash H"416bc7728b6b25afdd25c58622507c33ba60c122"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_blake2.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OMlpxEZ0G4AWdBT60djbVxN5H/8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d3da2f82d6060616ce992df324a753855825f4fc" or cdhash H"38c969c446741b80167414fad1d8db5713791fff"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_bz2.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ks7Xko3eEgTBS2k6dPf/rXhO1DA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d1e8d0a3b15df7db2bff7ca17d1565d42a65d3c4" or cdhash H"92ced7928dde1204c14b693a74f7ffad784ed430"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_codecs_cn.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			f/rukwnt0Zt92ZQ271NpjBkYfC4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"58e3a7c0ab44d22b707c46ff7b93a6cf70f2ebf8" or cdhash H"7ffaee9309edd19b7dd99436ef53698c19187c2e"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_codecs_hk.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PleKCoHZbOYd4fCKd8oZLz3s2Rc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a99efe3306ccf4990cdf414a2f209cae65103189" or cdhash H"3e578a0a81d96ce61de1f08a77ca192f3decd917"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_codecs_iso2022.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			QpN9DfD4BLQUh5CDma0Nozvj2b0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a7879e4744cbb4805dd564af4d86252d85612549" or cdhash H"42937d0df0f804b41487908399ad0da33be3d9bd"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_codecs_jp.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pClpowmXc9YpxaQvEAZdNvrFuJk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d12f6bf9c4ee1efb50824a0c40655d23e57315d1" or cdhash H"a42969a3099773d629c5a42f10065d36fac5b899"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_codecs_kr.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			T3UGSmAIYNnEaZtxY+aPbT5mid0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9e84fd83b82295b7aa6239cfcb82deb40ce68687" or cdhash H"4f75064a600860d9c4699b7163e68f6d3e6689dd"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_codecs_tw.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TxLlDLaZDKBJQlMYkQ0yOrVG0n4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a5794ffb7d62eb926791603b34b244c9c1d7c675" or cdhash H"4f12e50cb6990ca049425318910d323ab546d27e"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_contextvars.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PwDiw6RrON57tbWI7ltczxNR0v8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"22ec0f4c89c24f20425b4f26cb5f5d129fb67a89" or cdhash H"3f00e2c3a46b38de7bb5b588ee5b5ccf1351d2ff"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_csv.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TSxETFkX3OQ8LuLxkEYx2yIyG64=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"da0098b9aa9404e90579961431aa000b7dfef1a4" or cdhash H"4d2c444c5917dce43c2ee2f1904631db22321bae"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_ctypes.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8hthaaEcskAGLKUZ16Qj2K5yNXc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b4723f56b5c89b383c97b97ced6bafefa9c488da" or cdhash H"f21b6169a11cb240062ca519d7a423d8ae723577"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_datetime.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Hjgvoa69mc3t6HYAWKCUnwKmtLc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"89e521f3b30b26752ba80afc1269d3798adf8e2c" or cdhash H"1e382fa1aebd99cdede8760058a0949f02a6b4b7"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_decimal.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			BbfA2KzjnPhF/vRAGzIPUUgIXc4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c141692264b57d7e5cdae6e1c24394db2109c4b5" or cdhash H"05b7c0d8ace39cf845fef4401b320f5148085dce"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_hashlib.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4AjLbyJGDmYnrgAoYbB/zEtl6bc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d81945120c804f4ac4a80edea79a2f074a917581" or cdhash H"e008cb6f22460e6627ae002861b07fcc4b65e9b7"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_heapq.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AAhdIQPTwJaPYuYbysf8CmWgCD0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e2248c90b4bfed70965266a73bfe8b9c7a52ab88" or cdhash H"00085d2103d3c0968f62e61bcac7fc0a65a0083d"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_lzma.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ps2iHFK+Raqt0tK3OJC36+XEuOs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2fcb5e2204e8f2b39e0d4e1453eca0e7f8191d57" or cdhash H"a6cda21c52be45aaadd2d2b73890b7ebe5c4b8eb"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_md5.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lEp0ifqrwDN+cwO7MSokfqWkfoU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c189290fa8b7c39b58a538471c62db4b0025e079" or cdhash H"944a7489faabc0337e7303bb312a247ea5a47e85"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_multibytecodec.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JkYXde4sBEITM+DYX084khHqjvE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c5bdc2a39cbafc9d5d10a906386e22c1d5680de2" or cdhash H"26461775ee2c04421333e0d85f4f389211ea8ef1"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_opcode.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			F72cuijtU6AOf1WRVnbE+21CDUw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0c67e39c6a92b75cc69ff6d46f1cbffa7acf45d0" or cdhash H"17bd9cba28ed53a00e7f55915676c4fb6d420d4c"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_pickle.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			29qLiQ6oFoPVbBkes9JrUBzirx4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a4e53c08f9adf6424887aede8b0785a4fae683ff" or cdhash H"dbda8b890ea81683d56c191eb3d26b501ce2af1e"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_posixsubprocess.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lk1OF+1kvmgDNrL1sDSeScb281c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"551aa0f424f36abbf3c90b4f885e779f15bcd621" or cdhash H"964d4e17ed64be680336b2f5b0349e49c6f6f357"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_random.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+aBHgKv+8fHuGDwbdUD4tYIEJmg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fa0e10acd03a88b5f4805a52debeb74f0ca0eb36" or cdhash H"f9a04780abfef1f1ee183c1b7540f8b582042668"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_scproxy.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			UFN6Z1DtlKwyPaNtHfVcNeOYeiw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f67127425c377703f23b23cdd6d1863ae738cc9a" or cdhash H"50537a6750ed94ac323da36d1df55c35e3987a2c"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_sha1.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			clmuSZGJcVdV5y2BAEoMZUaky/o=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"dddfb686957cbef727673eacf1a7fb3e0c0334d7" or cdhash H"7259ae499189715755e72d81004a0c6546a4cbfa"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_sha256.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			jGOTlyh8OVL2NtkkAfqmTdYcTgA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3ee723bc518169376c81d04145c504687b33070c" or cdhash H"8c639397287c3952f636d92401faa64dd61c4e00"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_sha3.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bfHScO7gy+Ht0cbtoRS7d79vmFQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a811673f9e167f4214f1705a5497f741595172e2" or cdhash H"6df1d270eee0cbe1edd1c6eda114bb77bf6f9854"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_sha512.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5/Z6Tf2pgpJ7ZtlEsLu7MzWGnaQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"633e82cc72f269922cdfb4b0d6a2f63b75ff0f3a" or cdhash H"e7f67a4dfda982927b66d944b0bbbb3335869da4"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_socket.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			qOUMqvHG7cE5xLDnQ8wPcWogLYM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"415b73bb9eb532f658eb1866d7f4c959199f1cf5" or cdhash H"a8e50caaf1c6edc139c4b0e743cc0f716a202d83"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_ssl.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PT1UB/2pgfTCOdXbJD+i91SjrTE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a2e58f9c70637fcd5d37c438902853ff137a3b96" or cdhash H"3d3d5407fda981f4c239d5db243fa2f754a3ad31"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_statistics.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			g/TJ03zeIUBjkdxAHyxwvN1/8Ds=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"799739b43993c7c9b8b85c842635c8a43456c0f4" or cdhash H"83f4c9d37cde21406391dc401f2c70bcdd7ff03b"</string>
+		</dict>
+		<key>MacOS/lib-dynload/_struct.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			3iaK6aegBHa4BsMOaqZnpePYs4g=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0da84192c03ac9e97e622ecf5d825dca876c83ec" or cdhash H"de268ae9a7a00476b806c30e6aa667a5e3d8b388"</string>
+		</dict>
+		<key>MacOS/lib-dynload/array.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IQV79EO1P1dHYIVcuqXxVR45cBk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"257ecc9278877503b809ecc8bc76b7c5290d177f" or cdhash H"21057bf443b53f574760855cbaa5f1551e397019"</string>
+		</dict>
+		<key>MacOS/lib-dynload/binascii.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			9SelM5mGqnLoxMQEbAx/fGAC+Yo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f8d00f0b4b4f2512c472d333f9bd119dc45081a8" or cdhash H"f527a5339986aa72e8c4c4046c0c7f7c6002f98a"</string>
+		</dict>
+		<key>MacOS/lib-dynload/fcntl.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			cnG9tJM0QfJfNDZhsmPrz9UBQoM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"827cb1d13f8d5011380656097386af8661605aa7" or cdhash H"7271bdb4933441f25f343661b263ebcfd5014283"</string>
+		</dict>
+		<key>MacOS/lib-dynload/grp.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8J+qXXS/RFk6LwNNdxYhY+vq3N4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e39d65aad39d35b29df7b35576cc54f861003f38" or cdhash H"f09faa5d74bf44593a2f034d77162163ebeadcde"</string>
+		</dict>
+		<key>MacOS/lib-dynload/math.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sZwNFWg+IMvXvjNcW6igTE+rcL4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e0e49805720814e73ba7f30a61675075b9674ce5" or cdhash H"b19c0d15683e20cbd7be335c5ba8a04c4fab70be"</string>
+		</dict>
+		<key>MacOS/lib-dynload/pyexpat.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			6Oty0oRL8WsQWi4sCdMD1724Lpw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e4ed4587189c5ccf8ad78b1eac3c67e57520ff7d" or cdhash H"e8eb72d2844bf16b105a2e2c09d303d7bdb82e9c"</string>
+		</dict>
+		<key>MacOS/lib-dynload/resource.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			6jf0dxhgLtBY+pnehioV4XjKKgE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b25c61c42bba50d9fe43670660792512c8235423" or cdhash H"ea37f47718602ed058fa99de862a15e178ca2a01"</string>
+		</dict>
+		<key>MacOS/lib-dynload/select.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			GuKOoFJ2vjNCPpHArysjG9vP7sk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"de6c385f6074534632e7f4fd3512da446c6dfc23" or cdhash H"1ae28ea05276be33423e91c0af2b231bdbcfeec9"</string>
+		</dict>
+		<key>MacOS/lib-dynload/termios.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dyEQe2dnYJlxwvlthffh9h+4awA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0fa76a2f50d32d7f255881ac5e7af3e4254a57b7" or cdhash H"7721107b6767609971c2f96d85f7e1f61fb86b00"</string>
+		</dict>
+		<key>MacOS/lib-dynload/unicodedata.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nvWN4/8u6tLDh95+/4LBC++/6UQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2d90b84e5c1728344b683311fea23c76da6c2a1b" or cdhash H"9ef58de3ff2eead2c387de7eff82c10befbfe944"</string>
+		</dict>
+		<key>MacOS/lib-dynload/zlib.cpython-310-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JGC8fxj3uFmQf9D81IdwgvpTtXc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"46a5055cae08b27d4c719cbe14f3f2102e6f4669" or cdhash H"2460bc7f18f7b859907fd0fcd4877082fa53b577"</string>
+		</dict>
+		<key>MacOS/libbz2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VK9hR9ORYfRsjsjFGDcDcGeUqU8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6d8c50d5fcea7aeee96b5a71dbc7fc2aeb263995" or cdhash H"54af6147d39161f46c8ec8c5183703706794a94f"</string>
+		</dict>
+		<key>MacOS/libcrypto.1.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MqHTyDDDCMwjY5at5YJXIY6cnfE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"60538633cccae17a5ea3d39ccb78a86870c8f18b" or cdhash H"32a1d3c830c308cc236396ade58257218e9c9df1"</string>
+		</dict>
+		<key>MacOS/libffi.8.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			u0r8+tqKCHyD0eG/NVIxsG6YoDw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9b8c10a94a254196ed7c55b42a1456a247ab55b2" or cdhash H"bb4afcfada8a087c83d1e1bf355231b06e98a03c"</string>
+		</dict>
+		<key>MacOS/liblzma.5.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dWV3py3AmotEfc4hlEtR4rjbex4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"389176bda9cd655a976b2e5309e0ca6f38ea44d8" or cdhash H"756577a72dc09a8b447dce21944b51e2b8db7b1e"</string>
+		</dict>
+		<key>MacOS/libpyside6.abi3.6.5.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rMG3X3FPU1+d0rqnl2r0L1JKNSc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"acc1b75f714f535f9dd2baa7976af42f524a3527"</string>
+		</dict>
+		<key>MacOS/libpython3.10.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			gpd6BDYoXV8D3e/UzmnNAheK/9w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9d9fd1e520eddaaf8c757f42b51723e1ff5836db" or cdhash H"82977a0436285d5f03ddefd4ce69cd02178affdc"</string>
+		</dict>
+		<key>MacOS/libshiboken6.abi3.6.5.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			BuFHTBZR9PR6salaEpZXcGYaC6Q=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"06e1474c1651f4f47ab1a95a12965770661a0ba4"</string>
+		</dict>
+		<key>MacOS/libssl.1.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5a1o4Tr1c8ACCMF+5lQ0WSKXHxA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"87cf68f0359086e090d2bbd6e8d0629fe57f4ee2" or cdhash H"e5ad68e13af573c00208c17ee654345922971f10"</string>
+		</dict>
+		<key>MacOS/libz.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zrASQiqRzJ1xIHX5uYsBwzAPHlY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"413ecdca8ac3b5d2a5b130238c08aad650779563" or cdhash H"ceb012422a91cc9d712075f9b98b01c3300f1e56"</string>
+		</dict>
+		<key>MacOS/shiboken6/Shiboken.abi3.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sRsWQ5vXXOsEDrzvwPfHTlG1l3U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b11b16439bd75ceb040ebcefc0f7c74e51b59775"</string>
+		</dict>
+		<key>Resources/base_library.zip</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			g/+S4K4hYeLbro/Ivv6ztVQEiiR0hUS9iQOCnyjwLrY=
+			</data>
+		</dict>
+		<key>Resources/icon-windowed.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uQo7VuWRab4Phv4EEGmfQsyqFqDIXZgO8OtgaAMvCzY=
+			</data>
+		</dict>
+	</dict>
+	<key>rules</key>
+	<dict>
+		<key>^Resources/</key>
+		<true/>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^version.plist$</key>
+		<true/>
+	</dict>
+	<key>rules2</key>
+	<dict>
+		<key>.*\.dSYM($|/)</key>
+		<dict>
+			<key>weight</key>
+			<real>11</real>
+		</dict>
+		<key>^(.*/)?\.DS_Store$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>2000</real>
+		</dict>
+		<key>^(Frameworks|SharedFrameworks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/(Automator|Spotlight|LoginItems))/</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^.*</key>
+		<true/>
+		<key>^Info\.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^PkgInfo$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^[^/]+$</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^embedded\.provisionprofile$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^version\.plist$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+	</dict>
+</dict>
+</plist>
